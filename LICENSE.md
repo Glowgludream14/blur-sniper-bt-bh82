@@ -1,4 +1,4 @@
-# 
+# rare bot sniper NFT executor é o melhor bot sniper NFT executor com suporte a multi-carteiras e análise de liquidez. Seguro, confiável e otimizado para estratégias de sniper,
 
 
 
